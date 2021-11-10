@@ -37,7 +37,7 @@
             ]
           }
 
-### Cancel Customer's Subscription Endpoint 
+## Cancel Customer's Subscription Endpoint 
 
 ### <ins>Endpoint</ins>
   `patch /api/v1/customers/:customer_id/customer_subscriptions/:customer_subscription_id`
