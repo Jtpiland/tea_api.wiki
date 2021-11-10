@@ -15,6 +15,7 @@
                    "subscription_id" : 1, 
                    "status": 0
                   }
+               ```
 
      * Response:
        ```json 
@@ -29,11 +30,12 @@
                        "status": "available",
                        "frequency": "weekly"
                        }
-                   }
-                ]
-             }
-           ...
-          ]
+                    }
+                  ]
+                }
+             ...
+            ]
+          }
 
 ### Cancel Customer's Subscription Endpoint 
 
@@ -52,7 +54,8 @@
                    "subscription_id": 1,
                    "status": "cancelled"
                  }
-
+              ```
+        
      * Response: 
        ```json 
             {
@@ -77,6 +80,7 @@
                      }, 
                    ... 
                   ]
+                }
 
 ## Customer's Subscriptions Endpoint 
 
@@ -110,3 +114,4 @@
                      }
                    }
                  ]
+              }
